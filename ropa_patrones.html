@@ -1,3 +1,14 @@
+<script>
+  (function () {
+    let vp = document.querySelector('meta[name="viewport"]');
+    if (!vp) {
+      vp = document.createElement('meta');
+      vp.name = 'viewport';
+      document.head.appendChild(vp);
+    }
+    vp.content = 'width=device-width, initial-scale=1.0, maximum-scale=5.0';
+  })();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -27,6 +38,24 @@
 </script>
 
 <style>
+  @media (max-width: 639px) {
+  #landing-costura-wrapper {
+    font-size: 16px !important;
+  }
+  #landing-costura-wrapper h1 {
+    font-size: 2rem !important;
+    line-height: 1.2 !important;
+  }
+  #landing-costura-wrapper h2 {
+    font-size: 1.65rem !important;
+    line-height: 1.25 !important;
+  }
+  #landing-costura-wrapper p,
+  #landing-costura-wrapper li {
+    font-size: 1rem !important;
+    line-height: 1.55 !important;
+  }
+}
   /* Ocultar cabecera, barra lateral, comentarios y pies de página de Blogger en esta entrada */
   .header-outer, #header-wrapper, .centered-top-container, .tabs-outer,
   .sidebar-container, .column-right-outer, .column-left-outer, #sidebar-wrapper,
